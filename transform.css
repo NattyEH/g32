@@ -1,0 +1,21 @@
+#cajaPrincipal {
+    background-color: skyblue;
+    border-radius: 4px;
+    filter: blur(10px);
+    transition: filter .2s;
+}
+
+.cajas {
+background-color: pink;
+height: 100px;
+
+}
+
+#cajaPrincipal:hover {
+    filter: blur(0);
+
+}
+
+#gatito {
+    filter: drop-shadow(4px 4px 20px black);
+}

@@ -1,0 +1,39 @@
+#padre {
+background-color: skyblue;
+height: 300px;
+display: flex;
+justify-content: space-around;
+flex-wrap: wrap;
+gap: 20px;
+}
+
+
+.hijo { 
+    background-color: rgb(0, 0, 0);
+    border-radius: 10px;
+    width: 300px;
+    box-shadow: 0 4px 10px; color: black;
+}
+
+.hijo:nth-child(1) {
+    background-color: rgb(255, 5, 5);
+    align-self: self-start;
+ 
+}
+
+.hijo:nth-child(2) {
+    background-color: rgb(108, 0, 151);
+    align-self: self-start;
+    
+}
+
+.hijo:nth-child(3) {
+    background-color: rgb(145, 255, 0);
+    align-self: self-start;
+}
+
+@media (width < 900px) {
+    #padre {
+        flex-direction: column;
+    }
+}
